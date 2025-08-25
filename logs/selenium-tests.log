@@ -1,0 +1,21 @@
+2025-08-20 10:54:17 [main] INFO  TestNgTestCase - ===== Test Started: launchBrowser =====
+2025-08-20 10:54:20 [main] INFO  TestNgTestCase - Chrome browser launched successfully.
+2025-08-20 10:54:20 [main] INFO  TestNgTestCase - Browser window maximized.
+2025-08-20 10:54:25 [main] INFO  TestNgTestCase - Navigated to: https://the-internet.herokuapp.com/windows
+2025-08-20 10:54:25 [main] INFO  TestNgTestCase - Browser closed successfully.
+2025-08-20 10:54:25 [main] INFO  TestNgTestCase - ===== Test Finished: launchBrowser =====
+2025-08-20 11:50:31 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-20 11:50:31 [main] INFO  TestDatabaseFetch - Entering the username
+2025-08-20 11:50:35 [main] INFO  TestDatabaseFetch - Entering the password
+2025-08-20 11:50:49 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-20 11:50:49 [main] INFO  TestDatabaseFetch - Entering the username
+2025-08-20 11:50:54 [main] INFO  TestDatabaseFetch - Entering the password
+2025-08-20 11:51:09 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-20 11:51:09 [main] INFO  TestDatabaseFetch - Entering the username
+2025-08-20 11:51:13 [main] INFO  TestDatabaseFetch - Entering the password
+2025-08-20 11:51:26 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-20 11:51:26 [main] INFO  TestDatabaseFetch - Entering the username
+2025-08-20 11:51:30 [main] INFO  TestDatabaseFetch - Entering the password
+2025-08-20 11:51:45 [main] INFO  TestDatabaseFetch - Invoking the browser
+2025-08-20 11:51:45 [main] INFO  TestDatabaseFetch - Entering the username
+2025-08-20 11:51:49 [main] INFO  TestDatabaseFetch - Entering the password
